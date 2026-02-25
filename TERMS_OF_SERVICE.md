@@ -96,4 +96,4 @@ These Terms are governed by and construed in accordance with applicable laws. An
 
 If you have any questions about these Terms, please contact us at:
 
-**Email:** recapme.app@gmail.com
+**Email:** spiro.boris@yandex.ru
